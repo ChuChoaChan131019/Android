@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Multi Language App</string>
+    <string name="txt_wel">Welcome!</string>
+    <string name="hint_mail">Email Address</string>
+    <string name="hint_pass">Password</string>
+    <string name="btn_login">LOGIN</string>
+    <string name="txt_no_account">Don\'t have an account?</string>
+    <string name="txt_SignUp">Sign Up</string>
+</resources>

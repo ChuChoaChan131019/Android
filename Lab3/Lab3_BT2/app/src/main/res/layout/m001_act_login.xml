@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/purple_700"
+    tools:context=".M001LoginAct">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/txt_wel"
+        android:textSize="50sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="90dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"/>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="50dp"
+        android:padding="10dp"
+        android:hint="@string/hint_mail"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white" />
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="20dp"
+        android:padding="10dp"
+        android:hint="@string/hint_pass"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white" />
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="@color/Gray"
+        android:layout_marginHorizontal="30dp"
+        android:text="@string/btn_login"
+        android:textSize="15sp"
+        android:textStyle="bold"/>
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_no_account"
+            android:textSize="16sp"
+            android:layout_gravity="center"
+            android:textColor="@color/white"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_SignUp"
+            android:textSize="17sp"
+            android:layout_gravity="center"
+            android:textColor="@color/white"/>
+    </TableRow>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="100dp">
+
+        <TextView
+            android:id="@+id/tv_vi"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:text="Tiếng Việt"
+            android:gravity="center"
+            android:textColor="@color/white"/>
+
+        <TextView
+            android:id="@+id/tv_en"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:text="English"
+            android:gravity="center"
+            android:textColor="@color/white"/>
+
+        <TextView
+            android:id="@+id/tv_fr"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="Français"
+            android:textColor="@color/white"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Đổi đơn vị đo chiều dài</string>
+    <string name="txt_equivalent">Tương đương với</string>
+    <string name="txt_hint_len">Nhập giá trị</string>
+    <string name="unit_haily">Hải lý</string>
+    <string name="unit_dam">Dặm</string>
+    <string name="unit_km">Kilometer</string>
+    <string name="unit_ly">Lý</string>
+    <string name="unit_met">Met</string>
+    <string name="unit_yard">Yard</string>
+    <string name="unit_foot">Foot</string>
+    <string name="unit_inch">Inches</string>
+</resources>

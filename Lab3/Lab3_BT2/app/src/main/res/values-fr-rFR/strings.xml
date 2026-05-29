@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Multi Language App</string>
+    <string name="txt_wel">Accueil!</string>
+    <string name="hint_mail">adresse e-mail</string>
+    <string name="hint_pass">mot de passe</string>
+    <string name="btn_login">CONNEXION</string>
+    <string name="txt_no_account">Ne pas avoir de compte? </string>
+    <string name="txt_SignUp">signer</string>
+</resources>

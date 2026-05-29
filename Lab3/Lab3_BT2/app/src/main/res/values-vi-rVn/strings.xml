@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Multi Language App</string>
+    <string name="txt_wel">Xin chào!</string>
+    <string name="hint_mail">Email</string>
+    <string name="hint_pass">Mật khẩu</string>
+    <string name="btn_login">ĐĂNG NHẬP</string>
+    <string name="txt_no_account">Chưa có tài khoản?</string>
+    <string name="txt_SignUp">Vui lòng đăng ký</string>
+</resources>

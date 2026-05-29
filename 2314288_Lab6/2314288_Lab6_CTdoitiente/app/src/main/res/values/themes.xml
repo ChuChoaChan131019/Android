@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme._2314288_Lab6_CTdoitiente" parent="Theme.AppCompat.Light.DarkActionBar">
+    </style>
+
+    <style name="Theme._2314288_Lab6_CTdoitiente" parent="Base.Theme._2314288_Lab6_CTdoitiente" />
+</resources>

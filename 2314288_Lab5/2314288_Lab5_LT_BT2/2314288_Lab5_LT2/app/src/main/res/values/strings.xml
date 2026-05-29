@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Quick Call</string>
+    <string name="txt_mom">Mom</string>
+    <string name="txt_dad">Dad</string>
+    <string name="txt_crush">Crush</string>
+    <string name="txt_bother">Bother</string>
+    <string name="phone_mom">0912084441</string>
+    <string name="phone_dad">0988898575</string>
+    <string name="phone_crush">0912345678</string>
+    <string name="phone_brother">0845477822</string>
+</resources>

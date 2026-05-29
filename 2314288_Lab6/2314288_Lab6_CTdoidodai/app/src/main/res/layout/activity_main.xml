@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="100dp">
+        <EditText
+            android:id="@+id/txtNumber"
+            android:layout_width="0dip"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="10"
+            android:hint="@string/txt_hint_len"
+            android:inputType="numberDecimal"
+            tools:ignore="Suspicious0dp" />
+        <Spinner
+            android:id="@+id/spnUnitLen"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#00796B"
+        android:text="@string/txt_equivalent"
+        android:textColor="#FFEB3B"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="8dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1">
+            <TableRow
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblHaily"
+                    android:layout_width="200dp"
+                    android:layout_height="30dp"
+                    android:text="0.0"
+                    android:textSize="18dp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="@string/unit_haily"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </TableRow>
+            <TableRow
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblDam"
+                    android:layout_width="200dp"
+                    android:layout_height="30dp"
+                    android:text="0.0"
+                    android:textSize="18dp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="@string/unit_dam"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </TableRow>
+            <TableRow
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblKilometer"
+                    android:layout_width="200dp"
+                    android:layout_height="30dp"
+                    android:text="0.0"
+                    android:textSize="18dp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="@string/unit_km"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </TableRow>
+            <TableRow
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblLy"
+                    android:layout_width="200dp"
+                    android:layout_height="30dp"
+                    android:text="0.0"
+                    android:textSize="18dp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="@string/unit_ly"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </TableRow>
+            <TableRow
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblMet"
+                    android:layout_width="200dp"
+                    android:layout_height="30dp"
+                    android:text="0.0"
+                    android:textSize="18dp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="@string/unit_met"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </TableRow>
+            <TableRow
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblYard"
+                    android:layout_width="200dp"
+                    android:layout_height="30dp"
+                    android:text="0.0"
+                    android:textSize="18dp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="@string/unit_yard"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </TableRow>
+            <TableRow
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblFoot"
+                    android:layout_width="200dp"
+                    android:layout_height="30dp"
+                    android:text="0.0"
+                    android:textSize="18dp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="@string/unit_foot"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </TableRow>
+            <TableRow
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/lblInch"
+                    android:layout_width="200dp"
+                    android:layout_height="30dp"
+                    android:text="0.0"
+                    android:textSize="18dp"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:text="@string/unit_inch"
+                    android:textSize="18dp"
+                    android:textStyle="bold"
+                    android:gravity="center" />
+            </TableRow>
+
+
+
+        </TableLayout>
+    </ScrollView>
+
+
+
+</LinearLayout>
